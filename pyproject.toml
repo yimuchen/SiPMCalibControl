@@ -7,7 +7,7 @@ name = "gantry_control"
 authors = [{ name = "Yi-Mu Chen", email = "yimuchen@umd.edu" }]
 dependencies = [
   "gmqclient", # From GantryMQ package
-  "uproot==4.3.7",
+  "uproot==5.7.5",
   "awkward==1.10.4",
   "pyyaml",
   "flask-socketio", # Main server
